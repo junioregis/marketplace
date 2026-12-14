@@ -1,0 +1,682 @@
+[
+  {
+    "id": "veiculo-01",
+    "titulo": "Toyota Etios Hatch X 1.3 16V",
+    "preco": 51900,
+    "categoria": "Veículos",
+    "condicao": "Usado",
+    "prioridade": 10,
+    "imagens": [
+      "img/etios_01.jpg",
+      "img/etios_02.jpg",
+      "img/etios_03.jpg",
+      "img/etios_04.jpg",
+      "img/etios_05.jpg",
+      "img/etios_06.jpg"
+    ],
+    "descricao": "Toyota Etios Hatch X 1.3 16V Manual 2016/2017 Prata com 90.438 km originais. Único dono, 100% das revisões carimbadas na concessionária Toyota, documentação quitada e pronta para transferência imediata. Negociação direta com o proprietário (não aceito trocas).",
+    "detalhes": {
+      "Ano/Modelo": "2016/2017",
+      "Quilometragem": "90.438 km originais",
+      "Procedência": "Único dono, 100% revisado na concessionária Toyota",
+      "Câmbio / Motor": "Manual 6 marchas, 1.3 16V",
+      "Equipamentos": "Painel Smart Screen, Ar-condicionado, Direção Elétrica, Vidros e Travas elétricas, Som Pioneer, ABS e Airbag duplo",
+      "Acessórios Toyota": "Alarme integrado à chave e sensor de estacionamento traseiro",
+      "Transparência": "Necessita troca dos 4 pneus; leve amassado superficial na parte frontal inferior do capô; chave reserva com telecomando inativo",
+      "Documentação": "IPVA e licenciamento quitados, sem débitos ou gravame, manual completo"
+    }
+  },
+  {
+    "id": "teclado-01",
+    "titulo": "Teclado Corsair K55 RGB",
+    "preco": 200,
+    "categoria": "Periféricos",
+    "condicao": "Seminovo",
+    "prioridade": 7,
+    "imagens": [
+      "img/teclado_corsair_k55_rgb.jpg"
+    ],
+    "descricao": "Teclado confortável e silencioso, ideal para trabalho ou jogos. Tem luzes coloridas personalizáveis e apoio macio para os pulsos.",
+    "detalhes": {
+      "Iluminação": "Luzes RGB personalizáveis",
+      "Conforto": "Apoio de pulso removível",
+      "Conexão": "Cabo USB (funciona em PC e Mac)"
+    }
+  },
+  {
+    "id": "board-01",
+    "titulo": "Piratas de Maracaibo",
+    "preco": 245,
+    "categoria": "Jogos de Tabuleiro",
+    "condicao": "Seminovo",
+    "prioridade": 7,
+    "imagens": [
+      "img/piratas_do_maracaibo.jpg"
+    ],
+    "descricao": "Jogo de tabuleiro estratégico de piratas, em português. Jogado apenas 3 vezes, completo e em perfeito estado.",
+    "detalhes": {
+      "Jogadores": "1 a 4 jogadores",
+      "Idioma": "Português (MeepleBR)",
+      "Estado": "Jogado apenas 3x, completo"
+    }
+  },
+  {
+    "id": "livro-01",
+    "titulo": "Python Fluente",
+    "preco": 200,
+    "categoria": "Livros",
+    "condicao": "Seminovo",
+    "prioridade": 3,
+    "imagens": [
+      "img/python_fluente_novatec_2015.jpg"
+    ],
+    "descricao": "Clássico de programação em Python por Luciano Ramalho (1ª edição brasileira, 2015). Praticamente nunca lido, sem grifos ou marcas.",
+    "detalhes": {
+      "Editora": "Novatec / O'Reilly",
+      "Edição": "1ª edição (2015)",
+      "Idioma": "Português",
+      "Estado": "Excelente, sem grifos ou orelhas"
+    }
+  },
+  {
+    "id": "livro-02",
+    "titulo": "Spring Boot: Up & Running",
+    "preco": 180,
+    "categoria": "Livros",
+    "condicao": "Seminovo",
+    "prioridade": 3,
+    "imagens": [
+      "img/spring_boot_up_and_running.jpg"
+    ],
+    "descricao": "Guia prático de programação com Spring Boot (edição de 2021, em inglês). Praticamente nunca lido, sem grifos ou marcas.",
+    "detalhes": {
+      "Editora": "O'Reilly Media",
+      "Edição": "2021",
+      "Idioma": "Inglês",
+      "Estado": "Excelente, sem grifos ou orelhas"
+    }
+  },
+  {
+    "id": "livro-03",
+    "titulo": "Kotlin em Ação",
+    "preco": 75,
+    "categoria": "Livros",
+    "condicao": "Seminovo",
+    "prioridade": 3,
+    "imagens": [
+      "img/kotlin_em_acao.jpg"
+    ],
+    "descricao": "Livro completo sobre programação em Kotlin na JVM, escrito pelos criadores da linguagem (edição Novatec de 2017, em português). Praticamente nunca lido, sem grifos ou marcas.",
+    "detalhes": {
+      "Editora": "Novatec",
+      "Edição": "2017",
+      "Idioma": "Português",
+      "Estado": "Excelente, sem grifos ou orelhas"
+    }
+  },
+  {
+    "id": "livro-04",
+    "titulo": "Python Basics",
+    "preco": 145,
+    "categoria": "Livros",
+    "condicao": "Seminovo",
+    "prioridade": 3,
+    "imagens": [
+      "img/python_basics.jpg"
+    ],
+    "descricao": "Introdução prática ao Python 3 pela equipe do Real Python (4ª edição, em inglês). Praticamente nunca lido, sem grifos ou marcas.",
+    "detalhes": {
+      "Editora": "Real Python",
+      "Edição": "4ª edição",
+      "Idioma": "Inglês",
+      "Estado": "Excelente, sem grifos ou orelhas"
+    }
+  },
+  {
+    "id": "livro-05",
+    "titulo": "Análise Técnica do Mercado Financeiro",
+    "preco": 75,
+    "categoria": "Livros",
+    "condicao": "Seminovo",
+    "prioridade": 3,
+    "imagens": [
+      "img/analise_tecnica_do_mercado_financeiro.jpg"
+    ],
+    "descricao": "Referência clássica sobre análise gráfica, tendências e indicadores financeiros, por John J. Murphy (edição Alta Books de 2021, em português). Praticamente nunca lido, sem grifos ou marcas.",
+    "detalhes": {
+      "Editora": "Alta Books",
+      "Edição": "2021",
+      "Idioma": "Português",
+      "Estado": "Excelente, sem grifos ou orelhas"
+    }
+  },
+  {
+    "id": "livro-06",
+    "titulo": "Fique Rico Operando Opções",
+    "preco": 60,
+    "categoria": "Livros",
+    "condicao": "Seminovo",
+    "prioridade": 3,
+    "imagens": [
+      "img/fique_rico_operando_opcoes.jpg"
+    ],
+    "descricao": "Guia prático sobre precificação de opções, volatilidade e estratégias no mercado de derivativos, por Lee Lowell (2ª edição, Alta Books, 2018, em português). Praticamente nunca lido, sem grifos ou marcas.",
+    "detalhes": {
+      "Editora": "Alta Books",
+      "Edição": "2ª edição (2018)",
+      "Idioma": "Português",
+      "Estado": "Excelente, sem grifos ou orelhas"
+    }
+  },
+  {
+    "id": "livro-07",
+    "titulo": "O que o CEO quer que você saiba",
+    "preco": 40,
+    "categoria": "Livros",
+    "condicao": "Seminovo",
+    "prioridade": 3,
+    "imagens": [
+      "img/o_que_o_ceo_quer_que_voce_saiba.jpg"
+    ],
+    "descricao": "Clássico da gestão que explica os fundamentos financeiros e estratégicos de qualquer negócio, por Ram Charan (edição Sextante de 2017, em português). Praticamente nunca lido, sem grifos ou marcas.",
+    "detalhes": {
+      "Editora": "Sextante",
+      "Edição": "2017",
+      "Idioma": "Português",
+      "Estado": "Excelente, sem grifos ou orelhas"
+    }
+  },
+  {
+    "id": "livro-08",
+    "titulo": "Investindo no Mercado de Opções",
+    "preco": 50,
+    "categoria": "Livros",
+    "condicao": "Seminovo",
+    "prioridade": 3,
+    "imagens": [
+      "img/investindo_no_mercado_de_opcoes.jpg"
+    ],
+    "descricao": "Guia prático sobre operações e estratégias com opções na bolsa brasileira, por Elvis Pfützenreuter (2ª edição, Novatec, 2021, em português). Praticamente nunca lido, sem grifos ou marcas.",
+    "detalhes": {
+      "Editora": "Novatec",
+      "Edição": "2ª edição (2021)",
+      "Idioma": "Português",
+      "Estado": "Excelente, sem grifos ou orelhas"
+    }
+  },
+  {
+    "id": "livro-09",
+    "titulo": "Trading de Opções Para Leigos",
+    "preco": 95,
+    "categoria": "Livros",
+    "condicao": "Seminovo",
+    "prioridade": 3,
+    "imagens": [
+      "img/trading_de_opcoes_para_leigos.jpg"
+    ],
+    "descricao": "Guia acessível para operar opções no mercado financeiro, por Joe Duarte (3ª edição, Alta Books, em português). Pequena avaria: orelhas no canto superior direito das primeiras páginas; restante das páginas em perfeito estado, sem grifos.",
+    "detalhes": {
+      "Editora": "Alta Books",
+      "Edição": "3ª edição",
+      "Idioma": "Português",
+      "Estado": "Pequenas orelhas nas primeiras páginas; miolo perfeito"
+    }
+  },
+  {
+    "id": "livro-10",
+    "titulo": "JUnit in Action",
+    "preco": 225,
+    "categoria": "Livros",
+    "condicao": "Seminovo",
+    "prioridade": 3,
+    "imagens": [
+      "img/junit_in_action.jpg"
+    ],
+    "descricao": "Guia completo de testes unitários em Java com foco em JUnit 5, por Cătălin Tudose (3ª edição, Manning, 2020, em inglês). Praticamente nunca lido, sem grifos ou marcas.",
+    "detalhes": {
+      "Editora": "Manning Publications",
+      "Edição": "3ª edição (2020)",
+      "Idioma": "Inglês",
+      "Estado": "Excelente, sem grifos ou orelhas"
+    }
+  },
+  {
+    "id": "livro-11",
+    "titulo": "Learning Spring Boot 2.0",
+    "preco": 175,
+    "categoria": "Livros",
+    "condicao": "Seminovo",
+    "prioridade": 3,
+    "imagens": [
+      "img/learning_spring_boot_2_0.jpg"
+    ],
+    "descricao": "Desenvolvimento de microsserviços e programação reativa com Spring Boot 2.0 e Spring WebFlux, por Greg L. Turnquist (2ª edição, Packt, 2017, em inglês). Praticamente nunca lido, sem grifos ou marcas.",
+    "detalhes": {
+      "Editora": "Packt Publishing",
+      "Edição": "2ª edição (2017)",
+      "Idioma": "Inglês",
+      "Estado": "Excelente, sem grifos ou orelhas"
+    }
+  },
+  {
+    "id": "livro-12",
+    "titulo": "Spring Microservices in Action",
+    "preco": 280,
+    "categoria": "Livros",
+    "condicao": "Seminovo",
+    "prioridade": 3,
+    "imagens": [
+      "img/spring_microservices_in_action.jpg"
+    ],
+    "descricao": "Guia prático para construir microsserviços em Java com Spring Boot e Spring Cloud, por John Carnell e Illary Huaylupo Sánchez (2ª edição, Manning, 2021, em inglês). Praticamente nunca lido, sem grifos ou marcas.",
+    "detalhes": {
+      "Editora": "Manning Publications",
+      "Edição": "2ª edição (2021)",
+      "Idioma": "Inglês",
+      "Estado": "Excelente, sem grifos ou orelhas"
+    }
+  },
+  {
+    "id": "livro-13",
+    "titulo": "Spring Boot in Action",
+    "preco": 120,
+    "categoria": "Livros",
+    "condicao": "Seminovo",
+    "prioridade": 3,
+    "imagens": [
+      "img/spring_boot_in_action.jpg"
+    ],
+    "descricao": "Introdução prática ao desenvolvimento de aplicações Java com Spring Boot, por Craig Walls (Manning, 2016, em inglês). Praticamente nunca lido, sem grifos ou marcas.",
+    "detalhes": {
+      "Editora": "Manning Publications",
+      "Edição": "1ª edição (2016)",
+      "Idioma": "Inglês",
+      "Estado": "Excelente, sem grifos ou orelhas"
+    }
+  },
+  {
+    "id": "livro-14",
+    "titulo": "Mastering Kafka Streams and ksqlDB",
+    "preco": 220,
+    "categoria": "Livros",
+    "condicao": "Seminovo",
+    "prioridade": 3,
+    "imagens": [
+      "img/mastering_kafka_streams_and_ksqldb.jpg"
+    ],
+    "descricao": "Construção de sistemas de dados em tempo real com Kafka Streams e ksqlDB na prática, por Mitch Seymour (O'Reilly, 2021, em inglês). Praticamente nunca lido, sem grifos ou marcas.",
+    "detalhes": {
+      "Editora": "O'Reilly Media",
+      "Edição": "1ª edição (2021)",
+      "Idioma": "Inglês",
+      "Estado": "Excelente, sem grifos ou orelhas"
+    }
+  },
+  {
+    "id": "livro-15",
+    "titulo": "Data Science do Zero",
+    "preco": 100,
+    "categoria": "Livros",
+    "condicao": "Seminovo",
+    "prioridade": 3,
+    "imagens": [
+      "img/data_science_do_zero.jpg"
+    ],
+    "descricao": "Noções fundamentais de Ciência de Dados usando Python na prática, por Joel Grus (2ª edição, Alta Books / O'Reilly, 2021, em português). Praticamente nunca lido, sem grifos ou marcas.",
+    "detalhes": {
+      "Editora": "Alta Books / O'Reilly",
+      "Edição": "2ª edição (2021)",
+      "Idioma": "Português",
+      "Estado": "Excelente, sem grifos ou orelhas"
+    }
+  },
+  {
+    "id": "livro-16",
+    "titulo": "Python Standard Library (QuickStudy)",
+    "preco": 40,
+    "categoria": "Livros",
+    "condicao": "Seminovo",
+    "prioridade": 3,
+    "imagens": [
+      "img/python_standard_library_quickstudy.jpg"
+    ],
+    "descricao": "Guia de referência rápida laminado da biblioteca padrão do Python 3.x (BarCharts / QuickStudy, em inglês). Praticamente nunca usado, em perfeito estado.",
+    "detalhes": {
+      "Editora": "BarCharts (QuickStudy)",
+      "Formato": "Guia laminado (6 páginas)",
+      "Idioma": "Inglês",
+      "Estado": "Excelente, sem marcas de uso"
+    }
+  },
+  {
+    "id": "console-01",
+    "titulo": "Xbox 360 Slim (Kit Completo)",
+    "preco": 895,
+    "categoria": "Consoles",
+    "condicao": "Usado",
+    "prioridade": 9,
+    "imagens": [
+      "img/xbox_360_slim_console.jpg",
+      "img/xbox_360_controle_original.jpg",
+      "img/xbox_360_chatpad_original.jpg",
+      "img/xbox_360_slim_case_ssd.jpg",
+      "img/xbox_360_kinect_original.jpg",
+      "img/xbox_360_cabo_av_original.jpg",
+      "img/xbox_360_slim_fonte_110v.jpg"
+    ],
+    "descricao": "Console Xbox 360 Slim revisado, com limpeza interna completa e troca da pasta térmica pela Arctic MX-6 realizadas em 19/03/2026. Kit completo pronto para jogar, acompanhando 2 controles originais sem fio, 1 teclado Chatpad original, sensor Kinect original, case para instalação de SSD/HD, cabo AV composto original (3 pontas RCA), fonte 110V original e cabo de força.",
+    "detalhes": {
+      "Console": "Xbox 360 Slim",
+      "Manutenção": "Limpeza interna e pasta térmica Arctic MX-6 (19/03/2026)",
+      "Controles": "2 unidades originais sem fio",
+      "Teclado (Chatpad)": "1 unidade original (encaixa no controle)",
+      "Sensor Kinect": "1 unidade original",
+      "Case para SSD/HD": "1 unidade (compatível com Xbox 360 Slim)",
+      "Cabo de Vídeo": "1 cabo AV composto original (3 pontas RCA: vermelho, branco e amarelo)",
+      "Alimentação": "1 fonte original 110V + 1 cabo de força"
+    }
+  },
+  {
+    "id": "acessorio-01",
+    "titulo": "Suporte para Tablet Rotação 360°",
+    "preco": 70,
+    "categoria": "Acessórios",
+    "condicao": "Seminovo",
+    "prioridade": 4,
+    "imagens": [
+      "img/suporte_tablet_rotacao_360.jpg"
+    ],
+    "descricao": "Suporte articulado de mesa com base giratória 360° e ajuste de altura e inclinação, compatível com tablets, iPads e notebooks de até 14 polegadas. Em perfeito estado de conservação.",
+    "detalhes": {
+      "Compatibilidade": "Tablets, iPads e notebooks até 14\"",
+      "Ajustes": "Base giratória 360°, altura e inclinação",
+      "Estado": "Excelente, sem marcas de uso"
+    }
+  },
+  {
+    "id": "acessorio-02",
+    "titulo": "Relógio Digital com Sensor de Gravidade",
+    "preco": 40,
+    "categoria": "Acessórios",
+    "condicao": "Seminovo",
+    "prioridade": 1,
+    "imagens": [
+      "img/relogio_digital_sensor_gravidade.jpg"
+    ],
+    "descricao": "Timer e relógio digital portátil com sensor de gravidade: basta girar o cubo para iniciar a contagem regressiva pré-definida. Ideal para cozinha, estudos (Pomodoro) e treinos.",
+    "detalhes": {
+      "Tipo": "Timer / Relógio digital",
+      "Funcionamento": "Sensor de gravidade (acionamento ao girar)",
+      "Estado": "Excelente, sem marcas de uso"
+    }
+  },
+  {
+    "id": "jogo-01",
+    "titulo": "Call of Duty: Black Ops II",
+    "preco": 115,
+    "categoria": "Jogos Xbox 360",
+    "condicao": "Seminovo",
+    "prioridade": 6,
+    "imagens": [
+      "img/call_of_duty_black_ops_2_xbox_360.jpg"
+    ],
+    "descricao": "Jogo original em mídia física para Xbox 360 (também retrocompatível com Xbox One e Series X). Possui campanha cinematográfica, modo Zombies e multiplayer clássico. Disco e capa original em estado impecável.",
+    "detalhes": {
+      "Plataforma": "Xbox 360",
+      "Mídia": "Física original com capa original",
+      "Estado": "Impecável"
+    }
+  },
+  {
+    "id": "jogo-02",
+    "titulo": "Call of Duty: World at War",
+    "preco": 95,
+    "categoria": "Jogos Xbox 360",
+    "condicao": "Seminovo",
+    "prioridade": 6,
+    "imagens": [
+      "img/call_of_duty_world_at_war_xbox_360.jpg"
+    ],
+    "descricao": "Jogo original em mídia física para Xbox 360 (também retrocompatível com Xbox One e Series X) ambientado na Segunda Guerra Mundial, com campanha intensa, modo cooperativo e o clássico modo Nazi Zombies. Disco e capa original em estado impecável.",
+    "detalhes": {
+      "Plataforma": "Xbox 360",
+      "Mídia": "Física original com capa original",
+      "Estado": "Impecável"
+    }
+  },
+  {
+    "id": "jogo-03",
+    "titulo": "Rayman Origins",
+    "preco": 75,
+    "categoria": "Jogos Xbox 360",
+    "condicao": "Seminovo",
+    "prioridade": 6,
+    "imagens": [
+      "img/rayman_origins_xbox_360.jpg"
+    ],
+    "descricao": "Jogo original em mídia física para Xbox 360 (também retrocompatível com Xbox One e Series X). Aventura de plataforma 2D aclamada pela crítica, com visual desenhado à mão e suporte para até 4 jogadores cooperativos. Disco e capa original em estado impecável.",
+    "detalhes": {
+      "Plataforma": "Xbox 360",
+      "Mídia": "Física original com capa original",
+      "Estado": "Impecável"
+    }
+  },
+  {
+    "id": "jogo-04",
+    "titulo": "L.A. Noire",
+    "preco": 70,
+    "categoria": "Jogos Xbox 360",
+    "condicao": "Seminovo",
+    "prioridade": 6,
+    "imagens": [
+      "img/la_noire_xbox_360.jpg"
+    ],
+    "descricao": "Jogo original em mídia física para Xbox 360 da Rockstar Games. Thriller policial ambientado na Los Angeles de 1947, com investigação criminal e tecnologia avançada de captura facial. Discos e capa original em estado impecável.",
+    "detalhes": {
+      "Plataforma": "Xbox 360",
+      "Mídia": "Física original com capa original",
+      "Estado": "Impecável"
+    }
+  },
+  {
+    "id": "jogo-05",
+    "titulo": "Call of Duty: Black Ops",
+    "preco": 90,
+    "categoria": "Jogos Xbox 360",
+    "condicao": "Seminovo",
+    "prioridade": 6,
+    "imagens": [
+      "img/call_of_duty_black_ops_xbox_360.jpg"
+    ],
+    "descricao": "Jogo original em mídia física para Xbox 360 (também retrocompatível com Xbox One e Series X). Campanha ambientada na Guerra Fria, modo Zombies e multiplayer clássico. Disco e capa original em estado impecável.",
+    "detalhes": {
+      "Plataforma": "Xbox 360",
+      "Mídia": "Física original com capa original",
+      "Estado": "Impecável"
+    }
+  },
+  {
+    "id": "jogo-06",
+    "titulo": "Fable III",
+    "preco": 65,
+    "categoria": "Jogos Xbox 360",
+    "condicao": "Seminovo",
+    "prioridade": 6,
+    "imagens": [
+      "img/fable_3_xbox_360.jpg"
+    ],
+    "descricao": "Jogo original em mídia física para Xbox 360 (também retrocompatível com Xbox One e Series X). RPG de ação e aventura da Lionhead Studios onde suas escolhas moldam o reino de Albion. Disco e capa original em estado impecável.",
+    "detalhes": {
+      "Plataforma": "Xbox 360",
+      "Mídia": "Física original com capa original",
+      "Estado": "Impecável"
+    }
+  },
+  {
+    "id": "jogo-07",
+    "titulo": "Dance Central 3",
+    "preco": 55,
+    "categoria": "Jogos Xbox 360",
+    "condicao": "Seminovo",
+    "prioridade": 6,
+    "imagens": [
+      "img/dance_central_3_xbox_360.jpg"
+    ],
+    "descricao": "Jogo original em mídia física para Xbox 360 (requer sensor Kinect). Inclui dezenas de músicas e coreografias para dançar sozinho ou em grupo. Disco e capa original em estado impecável.",
+    "detalhes": {
+      "Plataforma": "Xbox 360 (requer Kinect)",
+      "Mídia": "Física original com capa original",
+      "Estado": "Impecável"
+    }
+  },
+  {
+    "id": "jogo-08",
+    "titulo": "Grand Theft Auto V",
+    "preco": 155,
+    "categoria": "Jogos Xbox 360",
+    "condicao": "Seminovo",
+    "prioridade": 6,
+    "imagens": [
+      "img/gta_5_xbox_360.jpg"
+    ],
+    "descricao": "Jogo original em mídia física para Xbox 360 (edição com 2 discos: instalação e jogo). Aventura em mundo aberto em Los Santos com três protagonistas jogáveis. Discos e capa original em estado impecável.",
+    "detalhes": {
+      "Plataforma": "Xbox 360",
+      "Mídia": "Física original (2 discos) com capa original",
+      "Estado": "Impecável"
+    }
+  },
+  {
+    "id": "jogo-09",
+    "titulo": "Call of Duty: Modern Warfare 3",
+    "preco": 85,
+    "categoria": "Jogos Xbox 360",
+    "condicao": "Seminovo",
+    "prioridade": 6,
+    "imagens": [
+      "img/call_of_duty_modern_warfare_3_xbox_360.jpg"
+    ],
+    "descricao": "Jogo original em mídia física para Xbox 360 (também retrocompatível com Xbox One e Series X). Campanha épica de ação militar, modo cooperativo Special Ops e multiplayer clássico. Disco e capa original em estado impecável.",
+    "detalhes": {
+      "Plataforma": "Xbox 360",
+      "Mídia": "Física original com capa original",
+      "Estado": "Impecável"
+    }
+  },
+  {
+    "id": "acessorio-03",
+    "titulo": "Suporte Articulado de Mesa para Celular",
+    "preco": 65,
+    "categoria": "Acessórios",
+    "condicao": "Novo",
+    "prioridade": 4,
+    "imagens": [
+      "img/tripe_mesa_dobravel_smartphone.jpg",
+      "img/tripe_mesa_dobravel_smartphone_02.jpg",
+      "img/tripe_mesa_dobravel_smartphone_03.jpg",
+      "img/tripe_mesa_dobravel_smartphone_04.jpg",
+      "img/tripe_mesa_dobravel_smartphone_05.jpg",
+      "img/tripe_mesa_dobravel_smartphone_06.jpg",
+      "img/tripe_mesa_dobravel_smartphone_07.jpg",
+      "img/tripe_mesa_dobravel_smartphone_08.jpg"
+    ],
+    "descricao": "Braço suporte articulado flexível de mesa para celular com base reforçada. Compatível com todos os smartphones, ideal para gravação de vídeos, transmissões ao vivo e chamadas. Nunca usado.",
+    "detalhes": {
+      "Tipo": "Suporte articulado flexível de mesa",
+      "Base": "Reforçada para maior estabilidade",
+      "Compatibilidade": "Todos os smartphones",
+      "Estado": "Novo (nunca usado)"
+    }
+  },
+  {
+    "id": "acessorio-04",
+    "titulo": "Tripé de Mesa Dobrável Multiângulo para Smartphone",
+    "preco": 95,
+    "categoria": "Acessórios",
+    "condicao": "Seminovo",
+    "prioridade": 5,
+    "imagens": [
+      "img/tripe_mesa_dobravel_multiangulo.jpg",
+      "img/tripe_mesa_dobravel_multiangulo_02.jpg",
+      "img/tripe_mesa_dobravel_multiangulo_03.jpg",
+      "img/tripe_mesa_dobravel_multiangulo_04.jpg",
+      "img/tripe_mesa_dobravel_multiangulo_05.jpg",
+      "img/tripe_mesa_dobravel_multiangulo_06.jpg"
+    ],
+    "descricao": "Tripé de mesa dobrável e compacto com braço articulado multiângulo para smartphone. Ideal para fotografia, filmagens, transmissões ao vivo e chamadas de vídeo. Em perfeito estado.",
+    "detalhes": {
+      "Tipo": "Tripé de mesa dobrável multiângulo",
+      "Compatibilidade": "Smartphones",
+      "Estado": "Perfeito estado"
+    }
+  },
+  {
+    "id": "PJ350555",
+    "titulo": "Cafeteira Nescafé Dolce Gusto Drop",
+    "preco": 305,
+    "categoria": "Eletrodomésticos",
+    "condicao": "Usado",
+    "prioridade": 8,
+    "imagens": [
+      "img/cafeteira_dolce_gusto_drop_vermelha.jpg"
+    ],
+    "descricao": "Cafeteira Nescafé Dolce Gusto Drop Vermelha 220V, modelo com design moderno e preparo prático de bebidas quentes e frias em cápsulas.",
+    "detalhes": {
+      "Marca": "Nescafé Dolce Gusto",
+      "Modelo": "Drop",
+      "Cor": "Vermelha",
+      "Voltagem": "220V",
+      "Código": "PJ350555"
+    }
+  },
+  {
+    "id": "300055728",
+    "titulo": "Porta Cápsulas Manhattan para 40 Cápsulas",
+    "preco": 50,
+    "categoria": "Acessórios",
+    "condicao": "Seminovo",
+    "prioridade": 2,
+    "imagens": [
+      "img/porta_capsulas_manhattan_arthi.jpg"
+    ],
+    "descricao": "Porta Cápsulas Manhattan para 40 Cápsulas, suporte vertical em aço com design minimalista para organizar cápsulas de café.",
+    "detalhes": {
+      "Capacidade": "40 cápsulas",
+      "Dimensões": "27,5 x 9,5 x 19,5 cm"
+    }
+  },
+  {
+    "id": "22193992534",
+    "titulo": "Cantoneira Mão Francesa Preto Reforçada 25x30cm (2 Unidades)",
+    "preco": 65,
+    "categoria": "Acessórios",
+    "condicao": "Novo",
+    "prioridade": 4,
+    "imagens": [
+      "img/cantoneira_mao_francesa_preto_30x25.jpg"
+    ],
+    "descricao": "Par (2 unidades) de cantoneira mão francesa reforçada na cor preta, 25cm x 30cm com 1.5cm de espessura, fabricada em aço com pintura eletrostática.",
+    "detalhes": {
+      "Quantidade": "2 unidades",
+      "Dimensões": "25 x 30 cm",
+      "Material": "Aço com pintura eletrostática preta"
+    }
+  },
+  {
+    "id": "cantoneira-40x48",
+    "titulo": "Cantoneira Mão Francesa Preto Reforçada 40x48cm (2 Unidades)",
+    "preco": 130,
+    "categoria": "Acessórios",
+    "condicao": "Novo",
+    "prioridade": 5,
+    "imagens": [
+      "img/cantoneira_mao_francesa_preto_40x48.jpg"
+    ],
+    "descricao": "Cantoneira mão francesa reforçada na cor preta, 40cm x 48cm com 3cm de espessura, fabricada em aço com pintura eletrostática.",
+    "detalhes": {
+      "Dimensões": "40 x 48 cm",
+      "Espessura": "3 cm",
+      "Material": "Aço com pintura eletrostática preta"
+    }
+  }
+]
