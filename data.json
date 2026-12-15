@@ -394,23 +394,6 @@
     }
   },
   {
-    "id": "acessorio-02",
-    "titulo": "Relógio Digital com Sensor de Gravidade",
-    "preco": 40,
-    "categoria": "Acessórios",
-    "condicao": "Seminovo",
-    "prioridade": 1,
-    "imagens": [
-      "img/relogio_digital_sensor_gravidade.jpg"
-    ],
-    "descricao": "Timer e relógio digital portátil com sensor de gravidade: basta girar o cubo para iniciar a contagem regressiva pré-definida. Ideal para cozinha, estudos (Pomodoro) e treinos.",
-    "detalhes": {
-      "Tipo": "Timer / Relógio digital",
-      "Funcionamento": "Sensor de gravidade (acionamento ao girar)",
-      "Estado": "Excelente, sem marcas de uso"
-    }
-  },
-  {
     "id": "jogo-01",
     "titulo": "Call of Duty: Black Ops II",
     "preco": 115,
