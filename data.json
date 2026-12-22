@@ -661,5 +661,28 @@
       "Espessura": "3 cm",
       "Material": "Aço com pintura eletrostática preta"
     }
+  },
+  {
+    "id": "purificador-01",
+    "titulo": "Purificador de Água Everest Soft Slim (não está gelando)",
+    "preco": 350,
+    "categoria": "Eletrodomésticos",
+    "condicao": "Usado",
+    "prioridade": 5,
+    "imagens": [
+      "img/purificador_everest_soft_slim_01.jpg",
+      "img/purificador_everest_soft_slim_02.jpg",
+      "img/purificador_everest_soft_slim_03.jpg",
+      "img/purificador_everest_soft_slim_04.jpg",
+      "img/purificador_everest_soft_slim_05.jpg"
+    ],
+    "descricao": "Purificador de água Everest Soft Slim branco, com refrigeração por compressor e seletores para água natural e gelada. Defeito: não está gelando. Vendido no estado, sem garantia, ideal para quem vai consertar ou aproveitar peças.",
+    "detalhes": {
+      "Marca": "Everest (linha Soft)",
+      "Modelo": "Soft Slim",
+      "Cor": "Branco",
+      "Refrigeração": "Por compressor",
+      "Defeito": "Não está gelando (conserto por conta do comprador)"
+    }
   }
 ]
